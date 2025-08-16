@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+
+    <title>Index</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/css/bootstrap.min.css"
+        integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container-fluid" id="box">
+        <div id="heading">Flip game</div>
+        <div class="row">
+            <div class="col-lg-9 col-md-8" id="main-section">
+                <div class="card-container">
+                    <!--Column 1 Start-->
+                    <div class="row mt-3 justify-content-around">
+                        <div class="card flipcard" data-value="A">
+                            <div class="card face card-front">❓</div>
+                            <div class="card face card-back">A</div>
+                        </div>
+                        <div class="card flipcard" data-value="A">
+                            <div class="card face card-front">❓</div>
+                            <div class="card face card-back">A</div>
+                        </div>
+                        <div class="card flipcard" data-value="B">
+                            <div class="card face card-front">❓</div>
+                            <div class="card face card-back">B</div>
+                        </div>
+                        <div class="card flipcard" data-value="B">
+                            <div class="card face card-front">❓</div>
+                            <div class="card face card-back">B</div>
+                        </div>
+                    </div>
+                    <!--Column 1 End-->
+
+                    <!--Column 2 Start-->
+                    <div class="row mt-3 justify-content-around">
+                        <div class="card flipcard" data-value="C">
+                            <div class="card face card-front">❓</div>
+                            <div class="card face card-back">C</div>
+                        </div>
+                        <div class="card flipcard" data-value="C">
+                            <div class="card face card-front">❓</div>
+                            <div class="card face card-back">C</div>
+                        </div>
+                        <div class="card flipcard" data-value="D">
+                            <div class="card face card-front">❓</div>
+                            <div class="card face card-back">D</div>
+                        </div>
+                        <div class="card flipcard" data-value="D">
+                            <div class="card face card-front">❓</div>
+                            <div class="card face card-back">D</div>
+                        </div>
+                    </div>
+                    <!--Column 2 End-->
+
+                    <!--Column 3 Start-->
+                    <div class="row mt-3 mb-3 justify-content-around">
+                        <div class="card flipcard" data-value="E">
+                            <div class="card face card-front">❓</div>
+                            <div class="card face card-back">E</div>
+                        </div>
+                        <div class="card flipcard" data-value="E">
+                            <div class="card face card-front">❓</div>
+                            <div class="card face card-back">E</div>
+                        </div>
+                        <div class="card flipcard" data-value="F">
+                            <div class="card face card-front">❓</div>
+                            <div class="card face card-back">F</div>
+                        </div>
+                        <div class="card flipcard" data-value="F">
+                            <div class="card face card-front">❓</div>
+                            <div class="card face card-back">F</div>
+                        </div>
+                    </div>
+                    <!--Column 3 End-->
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-4 d-flex flex-column" id="sidebar">
+                <div class="mb-4">
+                    <h2>🕒 Timer</h2>
+                    <p id="timer">00:00</p>
+                </div>
+                <div class="mb-4">
+                    <h2>⭐ Score</h2>
+                    <p id="score">0</p>
+                </div>
+                <div class="mb-4">
+                    <h2>📍 Flip</h2>
+                    <p id="flip">0</p>
+                </div>
+
+                <div class="mt-auto text-left">
+                    <button id="reset" class="btn btn-danger center offset-5">reset</button>
+                </div>
+            </div>
+        </div>
+        <!--pop up start-->
+        <div id="popup">
+            <div class="popup-box">
+                <button id="x" onclick="closePopup()">X</button>
+                <p>You Won!!!</p>
+                <button id="r" onclick="resetGame()">Reset</button>
+            </div>
+        </div>
+        <!--pop up end-->
+    </div>
+</body>
+<script src="script.js"></script>
+
+</html>

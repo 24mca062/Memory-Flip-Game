@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Main</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&display=swap" rel="stylesheet">
+     <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <style>
+        body,
+        html {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-image: url('https://img.freepik.com/free-photo/flat-lay-birthday-composition-with-copyspace_23-2148109370.jpg?semt=ais_hybrid&w=740');
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+        }
+
+        #start {
+            background-color: rgb(190, 37, 190);
+            color: white;
+            font-size: 1.5vw;
+            height: 4vw;
+            width: 12vw;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+            margin-top:230px;
+            font-family: "Bungee", cursive;
+        }
+       @media(max-width:576px){
+       start {
+        font-size: 1.5rem;
+        padding:1rem 2rem;
+      }
+       }
+    </style>
+</head>
+
+
+    <body>
+        <div class="container text-center">
+        <button onclick="change_loc()" id="start">Start Game</button>
+        </div>
+    </body>
+   <script>
+    function change_loc(){
+        window.location.href= "index.html";
+    }
+    </script>
+</html>

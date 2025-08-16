@@ -1,0 +1,170 @@
+html,
+body {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: black;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#box {
+    padding: 20px;
+    height: 100%;
+}
+
+#heading {
+    font-size: 2.5vw;
+    background-color: #c3c7F4;
+    font-family: "bungee";
+    color: navy;
+    text-align: center;
+    font-weight: bold;
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+#main-section {
+    max-width: 100%;
+    border-radius: 20px;
+    border: 10px solid black;
+    background-color: #F2DDDC;
+}
+
+.card-container {
+    perspective: 1000px;
+}
+
+.card {
+    width: 150px;
+    height: 200px;
+    position: relative;
+    transform-style: preserve-3d;
+    transition: transform 0.8s;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+.card .face {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    border: 1px solid #dadada;
+    backface-visibility: hidden;
+    box-shadow: rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-front {
+    background-color: #deb3d9;
+    font-size: 3rem;
+}
+
+.card-back {
+    background-color: #f4e7fb;
+    transform: rotateY(180deg);
+    font-size: 3rem;
+}
+
+.card.is-flipped {
+    transform: rotateY(180deg);
+}
+
+#sidebar {
+    background-color: #F6BCBA;
+    color: rgb(226, 12, 55);
+    padding: 20px;
+    font-family: "bungee";
+    border-radius: 20px;
+    border: 10px solid black;
+    font-size: 1.2rem;
+    font-weight: bold;
+    display: flex;
+    flex-direction: column;
+}
+
+p {
+    color: rgb(1, 48, 49);
+    font-size: 25px;
+    font-family: 'bungee', cursive;
+}
+
+.reset-btn {
+    width: 8rem;
+    height: 3rem;
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-top: 300px;
+    border-radius: 8px;
+    margin: 0;
+}
+
+#popup {
+    display: none;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 999;
+}
+
+.popup-box {
+    width: 200px;
+    height: 200px;
+    color: black;
+    background-color: white;
+    text-align: center;
+    border-radius: 15px;
+    padding: 20px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.popup-box button {
+
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+#x {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: none;
+    border: none;
+    font-size: 18px;
+    font-weight: bold;
+    color: black;
+    cursor: pointer;
+}
+
+.popup-box p {
+    margin-top: 40px;
+    font-size: 20px;
+}
+
+#r {
+    margin-bottom: 5vw;
+    margin: 5px;
+    padding: 8px 12px;
+    background-color: cadetblue;
+    color: white;
+    cursor: pointer;
+}
